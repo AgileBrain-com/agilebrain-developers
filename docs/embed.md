@@ -2,6 +2,8 @@
 
 Use a direct link, an embedded frame, or a pop-up window. The AgileBrain Hub runs the full participant experience.
 
+A direct link needs no code, so you can start a pilot before you build anything else. See [Before You Connect](before-you-connect.md).
+
 ## Participant IDs
 
 - Add a participant ID to the link as `?sessionId=`. The Hub returns it as `session.customId` in every webhook.

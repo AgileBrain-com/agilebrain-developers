@@ -11,10 +11,15 @@ Documentation: **[agilebrain.com/developers](https://agilebrain.com/developers/)
 3. **Run and score.** The AgileBrain Hub runs the exercise and scores the session.
 4. **Receive scores.** The Hub posts `session.completed` to your webhook.
 
+## Start With a Link
+
+A direct link needs no code. Put your exercise link in a to-do item, a message, or a page in your product to run a pilot, then add the webhook when you want scores on your server. See [Before You Connect](docs/before-you-connect.md).
+
 ## Contents
 
 | Path | Description |
 |---|---|
+| [`docs/before-you-connect.md`](docs/before-you-connect.md) | What you build, what AgileBrain provides, and what to send us |
 | [`docs/embed.md`](docs/embed.md) | Direct link, embedded frame, and pop-up options |
 | [`docs/webhooks.md`](docs/webhooks.md) | Webhook events and payload |
 | [`examples/embed/`](examples/embed/) | A single HTML page with all three embed options |
