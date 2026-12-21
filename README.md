@@ -40,7 +40,7 @@ The test prints `HTTP 204`, and the receiver prints the participant ID and the s
 
 ## Access
 
-AgileBrain grants access to approved partners under an agreement. Onboarding includes your exercise link and deployment ID, webhook setup, and score definitions.
+AgileBrain grants access to approved partners under an agreement. Onboarding includes your exercise link and deployment ID, webhook setup and its signing secret, and score definitions.
 
 Request access at [agilebrain.com/developers](https://agilebrain.com/developers/#access).
 

@@ -20,7 +20,7 @@ You can build and test all of this now. The quickstart sends a sample delivery t
 ## What AgileBrain Provides at Onboarding
 
 - Your exercise link and deployment ID
-- Webhook setup for your organization
+- Webhook setup for your organization and its signing secret
 - Return URL setup, so participants land back in your product when they finish
 - Score definitions
 
